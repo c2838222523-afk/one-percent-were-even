@@ -1,12 +1,19 @@
-"""One Percent, One Last Line — v1.
+"""One Percent, One Last Line — v2 (final).
 
-v1: flat first draft. The phone just begs to be plugged in; no revenge,
-no consequence, no punchline landing. Kept as the baseline to beat in v2.
+v1: flat draft, the phone only begged to be plugged in. No stakes, no joke.
+v2: equal revenge + looming consequence + concrete numbers + short landing.
+    Ignored at 20, 10 and 5, the phone spends its last 1% texting your ex
+    "we need to talk" and dies before the follow-up, leaving you to explain
+    a message you never sent. Last beat stays two words: "We're even."
 """
 
 import os
 
-LINE = "I am at 1 percent battery and about to turn off, so please plug me in soon before I die."
+LINE = (
+    "1% left, so I'm spending it texting your ex 'we need to talk' "
+    "and dying before the follow-up. You ignored me at 20, 10 and 5. "
+    "We're even."
+)
 
 
 def main() -> None:
